@@ -1,16 +1,16 @@
 <h1 align="center">Hola 👋, soy Edyer Morales</h1>
-<h3 align="center">Dev de bots para Telegram, WhatsApp y Web desde La Habana 🇨🇺</h3>
+<h3 align="center">Dev de bots para Telegram, WhatsApp y Web desde Santa Clara 🇨🇺</h3>
 
 <p align="center">
-  <a href="https://t.me/tuTelegram"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"></a>
-  <a href="mailto:tucorreo@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://t.me/tedyer"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"></a>
+  <a href="mailto:edyermoralesoficial@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-- 🤖 Me dedico a **crear bots para Telegram, WhatsApp y automatizaciones web**
-- 🔭 Actualmente trabajando en **bot 2FA tipo Google Authenticator para Telegram**
+- 🤖 Me dedico a **crear bots para Telegram, WhatsApp, automatizaciones y webs**
+
 - 🌱 Siempre aprendiendo: **Python, Node.js, APIs y scraping**
-- 💬 Pregúntame sobre **bots, automatización, lavadoras Ariete** 😄
-- 📫 Escríbeme: **pon_tu_correo_aqui@gmail.com**
+
+- 📫 Escríbeme: **edyermoralesoficial@gmail.com**
 
 ---
 
