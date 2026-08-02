@@ -6,7 +6,7 @@
   <a href="mailto:edyermoralesoficial@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-- 🤖 Me dedico a **crear bots para Telegram, WhatsApp, automatizaciones y webs**
+- 🤖 Me dedico a **crear bots para Telegram, ~~WhatsApp~~, automatizaciones y webs (tiendas online, físicas, landing pages y demás…**
 
 - 🌱 Siempre aprendiendo: **Python, Node.js, Next.js, APIs y scraping**
 
